@@ -62,14 +62,14 @@ The order record only reaches the AI when the order number **and** the email bot
 The decision step works in this order:
 
 1. Greeting or `/start`: **ASK** for the order number and the email.
-2. Order number or email missing: **ASK** only for what is missing.
+2. Question about a specific order, with the order number or email missing: **ASK** only for what is missing.
 3. Both given but no matching order: **ASK** the customer to check both. No order information is given.
 4. Matching order:
    - **ESCALATE** if the order has a delivery issue, if the customer says it never arrived while the status is Delivered, if an "Escalate if" condition applies, or if the customer is upset or mentions a safety, security or legal issue.
    - otherwise **ANSWER** with the status, carrier, tracking number and expected delivery from the order record, plus the knowledge base answer when it helps.
-5. Not about an order and not covered by the knowledge base: **ESCALATE**.
+5. Not about a specific order: **ANSWER** from the knowledge base, or **ESCALATE** if its "Escalate if" condition applies or no entry covers it.
 
-It uses only facts from the order record and the knowledge base, and returns this JSON:
+It uses only facts from the order record and the knowledge base. If it cannot answer from them, the decision is ESCALATE, and it only tells the customer that a team member will follow up when the decision really is ESCALATE (so the team is always notified). It returns this JSON:
 
 | Field | Content |
 |---|---|
@@ -130,6 +130,7 @@ Send these messages to your bot:
 2. An order number without email: the bot asks for the email (ASK).
 3. An order number with the wrong email: the bot says it could not find a matching order, and gives no order information (ASK).
 4. An order with a delivery issue: the team gets a Slack message, the customer gets a holding reply (ESCALATE).
+5. A general question the knowledge base doesn't cover (e.g. shipping to another country): ESCALATE, with a Slack message.
 
 ---
 
