@@ -4,7 +4,7 @@ A customer support chatbot for "where is my order?" questions. It finds the orde
 
 [![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](https://www.youtube.com/watch?v=z9vibkdDwJE)
 
-[![Watch the video on YouTube](thumbnail.jpg)](https://www.youtube.com/watch?v=z9vibkdDwJE)
+[![Watch the video on YouTube](https://img.youtube.com/vi/z9vibkdDwJE/maxresdefault.jpg)](https://www.youtube.com/watch?v=z9vibkdDwJE)
 
 Example holding reply sent to the customer when the order has a delivery issue (fictional demo data):
 
