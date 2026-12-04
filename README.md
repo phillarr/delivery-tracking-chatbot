@@ -69,7 +69,7 @@ The decision step works in this order:
    - otherwise **ANSWER** with the status, carrier, tracking number and expected delivery from the order record, plus the knowledge base answer when it helps.
 5. Not about a specific order: **ANSWER** from the knowledge base, or **ESCALATE** if its "Escalate if" condition applies or no entry covers it.
 
-It uses only facts from the order record and the knowledge base. If it cannot answer from them, the decision is ESCALATE, and it only tells the customer that a team member will follow up when the decision really is ESCALATE (so the team is always notified). It returns this JSON:
+It uses only facts from the order record and the knowledge base. If it cannot answer from them, the decision is ESCALATE, and it only tells the customer that a team member will follow up when the decision really is ESCALATE (so the team is always notified). When a knowledge base entry matches, its answer is always included, even when the bot also asks for details. It returns this JSON:
 
 | Field | Content |
 |---|---|
@@ -130,7 +130,8 @@ Send these messages to your bot:
 2. An order number without email: the bot asks for the email (ASK).
 3. An order number with the wrong email: the bot says it could not find a matching order, and gives no order information (ASK).
 4. An order with a delivery issue: the team gets a Slack message, the customer gets a holding reply (ESCALATE).
-5. A general question the knowledge base doesn't cover (e.g. shipping to another country): ESCALATE, with a Slack message.
+5. A general question the knowledge base covers (e.g. how to return a product): the bot gives the rule (30 days) and asks for the order number, email and reason.
+6. A general question the knowledge base doesn't cover (e.g. shipping to another country): ESCALATE, with a Slack message.
 
 ---
 
