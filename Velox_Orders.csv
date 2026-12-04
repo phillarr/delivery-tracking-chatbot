@@ -1,0 +1,7 @@
+Order number,Customer email,Customer name,Company,Items,Status,Carrier,Tracking number,Shipped on,Expected delivery,Delivery issue
+ZG-20431,sarah@zestro.example,Sarah,Zestro Group,2 x USB-C docking station,Shipped,Northline Express,NLX-583920174,2026-12-01,2026-12-05,
+ZG-20440,sarah@zestro.example,Sarah,Zestro Group,10 x Wireless keyboard,Processing,,,,2026-12-09,
+ZG-20418,sarah@zestro.example,Sarah,Zestro Group,3 x USB-C docking station,Delivered,Northline Express,NLX-581144620,2026-11-21,2026-11-26,
+ZG-20402,sarah@zestro.example,Sarah,Zestro Group,4 x 27-inch monitor,Shipped,Northline Express,NLX-579301856,2026-11-12,2026-11-17,No tracking update since Nov 18 (stuck at carrier hub)
+ZG-20425,tom@brightway.example,Tom,Brightway Logistics,6 x Noise-cancelling headset,Shipped,Northline Express,NLX-582207391,2026-11-28,2026-12-04,
+ZG-20437,lena@northfield.example,Lena,Northfield Studio,1 x Laser printer,Shipped,Northline Express,NLX-583001248,2026-11-25,2026-11-28,Parcel reported lost by carrier

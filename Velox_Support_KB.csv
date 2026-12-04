@@ -1,0 +1,9 @@
+Topic,Question,Answer,Escalate if,ID
+Order status,Where is my order? / Has my order shipped?,"Orders ship within 2 business days. Once shipped, you receive a tracking link by email. If you did not receive it, reply with your order number and we will send it again.",Order is more than 10 business days late,KB-01
+Returns,How do I return a product?,"You can return unused products within 30 days of delivery. Reply with your order number and the reason for the return, and we will send you a prepaid return label.",Product was used or the 30 days have passed,KB-02
+Refunds,When will I get my refund?,Refunds are issued to the original payment method within 5 business days after we receive the returned product.,Customer says the refund is late or the amount is wrong,KB-03
+Invoices,Can I get a copy of my invoice?,"Invoices are available in your customer portal under Billing. If you cannot access it, reply with your order number and we will email a PDF copy.",Customer disputes an amount on the invoice,KB-04
+Delivery address,Can I change my delivery address?,The address can be changed until the order ships. Reply with your order number and the new address.,Order has already shipped,KB-05
+Warranty,Is my product under warranty?,All hardware products have a 2-year warranty from the delivery date. Reply with your order number and a short description of the issue to open a warranty request.,Product caused damage or a safety issue,KB-06
+Account access,I cannot log in to my account,"Use the Forgot password link on the login page. If you do not receive the email within 10 minutes, check your spam folder.",Customer reports a security issue or unknown activity on the account,KB-07
+Pricing,Can I get a volume discount?,Volume pricing is available from 50 units. Our sales team will contact you with a quote.,Always escalate to sales,KB-08
