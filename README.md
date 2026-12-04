@@ -2,11 +2,9 @@
 
 A customer support chatbot for "where is my order?" questions. It finds the order, checks that the customer's email matches before sharing anything, and decides: answer with the real order status, ask for the missing detail, or escalate to your team.
 
-<!-- Once the video is published, add the badge and thumbnail (and whitelist thumbnail.jpg):
-[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](<VIDEO_URL>)
+[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](https://www.youtube.com/watch?v=z9vibkdDwJE)
 
-[![Watch the video on YouTube](thumbnail.jpg)](<VIDEO_URL>)
--->
+[![Watch the video on YouTube](thumbnail.jpg)](https://www.youtube.com/watch?v=z9vibkdDwJE)
 
 Example holding reply sent to the customer when the order has a delivery issue (fictional demo data):
 
